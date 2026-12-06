@@ -1,5 +1,5 @@
 +++ 
-draft = true
+draft = false
 date = 2026-12-06T10:33:05+01:00
 title = "Bootstrapping 1Password into kubernetes using OpenTofu"
 description = "How i am using OpenTofu to bootstrap 1Password into a kubernetes-cluster"
